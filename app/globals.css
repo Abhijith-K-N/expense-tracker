@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-obsidian text-white/90 antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply rounded-xl border bg-white/[0.05] backdrop-blur-xl;
+    border-color: rgba(240, 165, 0, 0.12);
+  }
+  .glass-strong {
+    @apply rounded-xl border bg-white/[0.08] backdrop-blur-xl;
+    border-color: rgba(240, 165, 0, 0.2);
+  }
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-gold to-amber-400 bg-clip-text text-transparent;
+  }
+}
